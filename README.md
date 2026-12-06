@@ -10,7 +10,7 @@
 - **Version Control**: Git, GitHub
 - **UX Design**: User Research, Wireframing, Prototyping, Usability Testing, UI Design, Figma
 - **API Testing**: Postman, RESTful APIs, Integration Testing
-- **Mobile Development**: React Native, iOS, Android
+- **Mobile Development**: React Native, iOS, Android.
 
 
 ## Connect with me:
